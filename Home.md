@@ -25,7 +25,7 @@ download manually the jdk-*_linux-x64_bin.tar.gz file from: [Oracle JDK 11](http
 `sudo apt-get install oracle-java11-installer-local`
 
 
-### Git
+### Build tools
 
 `sudo apt-get install git`
 
@@ -45,7 +45,8 @@ download manually the jdk-*_linux-x64_bin.tar.gz file from: [Oracle JDK 11](http
 
 ## Download the RDF QDAG deployment package
 
-`git `
+`git clone https://github.com/amesmoudi/RDF_QDAG.git`
+
 ## Load Data: 
 
 `python3 rdf_loader.py rawdata/watdiv100k/watdiv100k bindata/watdiv100k`
